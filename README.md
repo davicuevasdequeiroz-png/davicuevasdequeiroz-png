@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Davi Cuevas
 
-<!--
-**davicuevasdequeiroz-png/davicuevasdequeiroz-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇧🇷 Brazil
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Where to find me
+
+<p align="left">
+  <a href="https://github.com/davicuevasdequeiroz-png">
+    <img src="https://img.shields.io/badge/GitHub-Davicuevasdequeiroz-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://instagram.com/davicuevasz">
+    <img src="https://img.shields.io/badge/Instagram-@davicuevasz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+### Backend
+
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+### Languages
+
+🇧🇷 Portuguese - Native Language   
+🇪🇸 Spanish - Advanced level     
+🇺🇸 English - Elementary
